@@ -1,0 +1,14 @@
+Video/
+downloads/
+clips/
+transcripts/
+model/
+parakeet-v0.6.1/
+assets/emoji/
+assets/fonts/
+__pycache__/
+.env
+graphify-out/
+upload_log.md
+instagram_upload_log.md
+youtube_upload_log.md
