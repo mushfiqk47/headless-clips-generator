@@ -2,6 +2,8 @@
 
 This repository is operated primarily by AI agents. Keep changes surgical, read `memory/status.md` and `graphify-out/GRAPH_REPORT.md` before exploring broadly, and never bypass the safety rules below.
 
+At the start of every session, read `graphify-out/GRAPH_REPORT.md` before inspecting any other project files.
+
 ## Quick Orientation
 
 - Single entry point: `clipper.py` (`doctor | run | score | upload | status`)
