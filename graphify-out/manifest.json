@@ -1,0 +1,146 @@
+{
+  "clipper.py": {
+    "mtime": 1798085191.5909712,
+    "seen": 1798085424.9074118,
+    "ast_hash": "288ee2ecf52aacb3b1479fb715cbcd7d",
+    "semantic_hash": "288ee2ecf52aacb3b1479fb715cbcd7d"
+  },
+  "pipeline/__init__.py": {
+    "mtime": 1798084489.9115746,
+    "seen": 1798085424.9074242,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "pipeline/config.py": {
+    "mtime": 1798085190.884976,
+    "seen": 1798085424.9074306,
+    "ast_hash": "629c2939cf91ef48452ed7b90a272e3b",
+    "semantic_hash": "629c2939cf91ef48452ed7b90a272e3b"
+  },
+  "pipeline/facecam.py": {
+    "mtime": 1798084528.6445384,
+    "seen": 1798085424.907435,
+    "ast_hash": "0c18ff82c4ecbe5650d49cc9f1eb5f0a",
+    "semantic_hash": "0c18ff82c4ecbe5650d49cc9f1eb5f0a"
+  },
+  "pipeline/ffmpeg_tools.py": {
+    "mtime": 1798084778.2330625,
+    "seen": 1798085424.9074388,
+    "ast_hash": "a36f97aa7477f601f9dc63f8b0829dc6",
+    "semantic_hash": "a36f97aa7477f601f9dc63f8b0829dc6"
+  },
+  "pipeline/highlights.py": {
+    "mtime": 1798085191.221404,
+    "seen": 1798085424.9074414,
+    "ast_hash": "77cd53dc4bd40ccfe2f5727050564467",
+    "semantic_hash": "77cd53dc4bd40ccfe2f5727050564467"
+  },
+  "pipeline/ingest.py": {
+    "mtime": 1798084527.3431945,
+    "seen": 1798085424.9074447,
+    "ast_hash": "b40c5f31c7bdfb4c58759a7e0d2840c0",
+    "semantic_hash": "b40c5f31c7bdfb4c58759a7e0d2840c0"
+  },
+  "pipeline/memory.py": {
+    "mtime": 1798084490.49439,
+    "seen": 1798085424.907447,
+    "ast_hash": "6f8362c21ff57815ae7e4acce67ea43f",
+    "semantic_hash": "6f8362c21ff57815ae7e4acce67ea43f"
+  },
+  "pipeline/platforms/__init__.py": {
+    "mtime": 1798084590.702566,
+    "seen": 1798085424.9074492,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "pipeline/platforms/instagram.py": {
+    "mtime": 1798084591.356629,
+    "seen": 1798085424.9074516,
+    "ast_hash": "053765549fc036fd10431e756d923bf0",
+    "semantic_hash": "053765549fc036fd10431e756d923bf0"
+  },
+  "pipeline/platforms/tiktok.py": {
+    "mtime": 1798084590.9978728,
+    "seen": 1798085424.907454,
+    "ast_hash": "ec9cbf3c84b421a9c14d669a03081e65",
+    "semantic_hash": "ec9cbf3c84b421a9c14d669a03081e65"
+  },
+  "pipeline/platforms/youtube.py": {
+    "mtime": 1798084591.714182,
+    "seen": 1798085424.9074569,
+    "ast_hash": "9a0653be3db6af35f80921dd3101c4a5",
+    "semantic_hash": "9a0653be3db6af35f80921dd3101c4a5"
+  },
+  "pipeline/render.py": {
+    "mtime": 1798084778.57402,
+    "seen": 1798085424.9074588,
+    "ast_hash": "e0952472377bab805ad1af067b31e0e1",
+    "semantic_hash": "e0952472377bab805ad1af067b31e0e1"
+  },
+  "pipeline/transcribe.py": {
+    "mtime": 1798084667.0369458,
+    "seen": 1798085424.9074612,
+    "ast_hash": "5535c38aa563b1610d3335e4bac583c9",
+    "semantic_hash": "5535c38aa563b1610d3335e4bac583c9"
+  },
+  "pipeline/transcribe_worker.py": {
+    "mtime": 1798084666.678797,
+    "seen": 1798085424.9074628,
+    "ast_hash": "cfaf9ef9e8c65937bafcad70e8dca9b9",
+    "semantic_hash": "cfaf9ef9e8c65937bafcad70e8dca9b9"
+  },
+  "pipeline/upload_runner.py": {
+    "mtime": 1798084590.403966,
+    "seen": 1798085424.9074657,
+    "ast_hash": "42f15661ebeb8eb1d28d772dc8bd94c1",
+    "semantic_hash": "42f15661ebeb8eb1d28d772dc8bd94c1"
+  },
+  "AGENTS.md": {
+    "mtime": 1798085211.4822574,
+    "seen": 1798085424.907468,
+    "ast_hash": "3d0bec36ec1c37bf33073ec7e2e68823",
+    "semantic_hash": "3d0bec36ec1c37bf33073ec7e2e68823"
+  },
+  "README.md": {
+    "mtime": 1798085413.8787427,
+    "seen": 1798085424.9074702,
+    "ast_hash": "efcdc3983840f47a0945ef0b3030bbaf",
+    "semantic_hash": "efcdc3983840f47a0945ef0b3030bbaf"
+  },
+  "description.txt": {
+    "mtime": 1795972730.8014107,
+    "seen": 1798085424.9074726,
+    "ast_hash": "484c75caadf3af079a3524fef88f605b",
+    "semantic_hash": "484c75caadf3af079a3524fef88f605b"
+  },
+  "docs/browser-flows.md": {
+    "mtime": 1795617376.301538,
+    "seen": 1798085424.907475,
+    "ast_hash": "7270fc342306d1511145b5339fa19adb",
+    "semantic_hash": "7270fc342306d1511145b5339fa19adb"
+  },
+  "memory/clips.md": {
+    "mtime": 1798084816.7012432,
+    "seen": 1798085424.9074771,
+    "ast_hash": "91324216b1d2ffe7f423affff7ae52be",
+    "semantic_hash": "91324216b1d2ffe7f423affff7ae52be"
+  },
+  "memory/sources.md": {
+    "mtime": 1798084818.6548471,
+    "seen": 1798085424.9074795,
+    "ast_hash": "c6ec4ee8e91c6ef93574f58fe9fb9db1",
+    "semantic_hash": "c6ec4ee8e91c6ef93574f58fe9fb9db1"
+  },
+  "memory/status.md": {
+    "mtime": 1798085290.2784512,
+    "seen": 1798085424.9074829,
+    "ast_hash": "090b0a35122e93f03c58b4b7a59cad13",
+    "semantic_hash": "090b0a35122e93f03c58b4b7a59cad13"
+  },
+  "prompts/highlight_system.md": {
+    "mtime": 1798085155.693501,
+    "seen": 1798085424.9074852,
+    "ast_hash": "e5a0aaabaf86980db4aff3192a21b124",
+    "semantic_hash": "e5a0aaabaf86980db4aff3192a21b124"
+  }
+}

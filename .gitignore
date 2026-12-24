@@ -18,8 +18,8 @@ transcripts/
 assets/emoji/
 model/*.gguf
 parakeet-v0.6.1/*.dll
-graphify-out/
-description.txt
+
+
 memory/status.md
 memory/sources.md
 memory/clips.md
